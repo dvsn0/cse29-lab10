@@ -6,17 +6,17 @@
 
 ## The Greeting 
 
-| Word   | Volume | Vibes |
+| Word   | Letter | test  |
 |--------|:------:|------:|
-| hello  | loud   | high  |
-| hi     | medium | ~     |
-| hi     | soft   | ~~    |
-| hello  | LOUD   | max   |
+| hello  | a      | .     |
+| hi     | b      | ~     |
+| hi     | d      | ~~    |
+| hello  | d      | ~~~   |
 
 - [x] hello
 - [x] hi
 - [x] hi
-- [ ] hello *(pending...)*
+- [ ] hello 
 
 ---
 
