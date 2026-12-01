@@ -2,6 +2,8 @@
 
 > *this is a **sample text** for* `md`
 
+![cute plant](./plantpot.png)
+
 ---
 
 ## The Greeting 
