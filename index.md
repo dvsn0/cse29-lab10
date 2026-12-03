@@ -2,7 +2,7 @@
 
 > *this is a **sample text** for* `md`
 
-![cute plant](./plantpot.png)
+![cute plant](./frost_porter.png)
 
 ---
 
