@@ -1,4 +1,4 @@
-# hello
+# [Check out my favorite albums of all time here](https://dvsn0.github.io/cse29-lab10/secret.html)
 
 > *this is a **sample text** for* `md`
 
