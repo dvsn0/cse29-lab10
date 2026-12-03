@@ -1,1 +1,3 @@
-This is a secret page
+![topsters](./chart.png)
+
+music is my life
